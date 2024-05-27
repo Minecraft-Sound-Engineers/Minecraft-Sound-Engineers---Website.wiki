@@ -1,6 +1,6 @@
 ## Minecraft: Sound Engineers
 
-[Home]()
+[Home](https://github.com/Minecraft-Sound-Engineers/Minecraft-SoundEngineers---Main-Mod/wiki)
 
 [Downloads](https://github.com/Minecraft-Sound-Engineers/Minecraft-SoundEngineers---Main-Mod/wiki/Downloads)
 
