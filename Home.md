@@ -1,4 +1,4 @@
-### Welcome to the Minecraft Sound Engineers wiki!
+## Welcome to the Minecraft Sound Engineers wiki!
 
 Im Isak Grönlund and I like to code. 
 
